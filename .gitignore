@@ -1,0 +1,32 @@
+# 大文件
+*.pt
+*.h5
+*.mp4
+*.avi
+*.mov
+*.jpg
+*.jpeg
+*.png
+*.gif
+
+# IDE 配置
+.idea/
+.vscode/
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# 模型和数据
+models/
+weights/
+data/
+datasets/
+runs/
+outputs/
+
+# 环境
+venv/
+env/
+.env
